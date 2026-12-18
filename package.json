@@ -10,7 +10,7 @@
     "@types/node": "^22.20.7",
     "@vitest/ui": "^5.1.2",
     "firebase-tools": "^15.38.1",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.3.0",
     "prettier": "3.10.2",
     "rollup": "^4.70.1",
     "rollup-plugin-copy": "^3.5.0",
